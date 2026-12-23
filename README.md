@@ -459,27 +459,6 @@ It demonstrates the practical application of Java programming concepts to a real
 - Object Relationships
 - Menu-Driven Programming
 
----
-
-## 16. Contributors
-
-| No. | Full Name | Role |
-|---:|---|---|
-| 1 | Member 1 | Team Leader |
-| 2 | Member 2 | Developer |
-| 3 | Member 3 | Developer |
-| 4 | Member 4 | Developer |
-| 5 | Member 5 | Developer |
-| 6 | Member 6 | Developer |
-
----
-
-## 17. License
-
-This project is intended for educational and academic purposes.
-
----
-
 **University Facility Management System (UFMS)**
 
 *Developed using Java and Object-Oriented Programming principles.*
