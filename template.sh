@@ -1,0 +1,16 @@
+touch src/BookingRules.java
+touch src/Facility.java
+touch src/User.java
+touch src/Classroom.java
+touch src/Laboratory.java
+touch src/Auditorium.java
+touch src/MeetingHall.java
+touch src/Library.java
+touch src/Student.java
+touch src/Lecturer.java
+touch src/Reservation.java
+touch src/FacilityService.java
+touch src/FacilityNotFoundException.java
+touch src/FacilityUnavailableException.java
+touch src/InvalidBookingException.java
+touch src/UniversityFacilityTest.java
